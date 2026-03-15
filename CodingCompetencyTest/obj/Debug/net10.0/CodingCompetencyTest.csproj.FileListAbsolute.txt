@@ -1,0 +1,14 @@
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\bin\Debug\net10.0\CodingCompetencyTest.exe
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\bin\Debug\net10.0\CodingCompetencyTest.deps.json
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\bin\Debug\net10.0\CodingCompetencyTest.runtimeconfig.json
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\bin\Debug\net10.0\CodingCompetencyTest.dll
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\bin\Debug\net10.0\CodingCompetencyTest.pdb
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.GeneratedMSBuildEditorConfig.editorconfig
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.AssemblyInfoInputs.cache
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.AssemblyInfo.cs
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.csproj.CoreCompileInputs.cache
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.dll
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\refint\CodingCompetencyTest.dll
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.pdb
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\CodingCompetencyTest.genruntimeconfig.cache
+E:\MyProjects\dotnet\exercise\CodingCompetencyTest\obj\Debug\net10.0\ref\CodingCompetencyTest.dll
